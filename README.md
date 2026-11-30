@@ -58,6 +58,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [1260-shift-2d-grid](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1260-shift-2d-grid) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1357-apply-discount-every-n-orders) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -294,6 +295,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0242-valid-anagram](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0387-first-unique-character-in-a-string) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1357-apply-discount-every-n-orders) |
 | [2404-most-frequent-even-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2404-most-frequent-even-element) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -488,6 +490,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1357-apply-discount-every-n-orders) |
 ## Data Stream
 |  |
 | ------- |
