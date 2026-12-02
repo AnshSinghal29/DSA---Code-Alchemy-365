@@ -54,6 +54,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0922-sort-array-by-parity-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1011-capacity-to-ship-packages-within-d-days) |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1254-number-of-closed-islands) |
 | [1260-shift-2d-grid](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1260-shift-2d-grid) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
@@ -135,6 +136,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0905-sort-array-by-parity](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0905-sort-array-by-parity) |
 | [0922-sort-array-by-parity-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0922-sort-array-by-parity-ii) |
 | [0977-squares-of-a-sorted-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0977-squares-of-a-sorted-array) |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -184,6 +186,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0392-is-subsequence](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0392-is-subsequence) |
 | [0680-valid-palindrome-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0680-valid-palindrome-ii) |
 | [0796-rotate-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0796-rotate-string) |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1768-merge-strings-alternately) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2409-count-days-spent-together) |
@@ -297,6 +300,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0242-valid-anagram](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0387-first-unique-character-in-a-string) |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1357-apply-discount-every-n-orders) |
 | [2404-most-frequent-even-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2404-most-frequent-even-element) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -384,6 +388,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 ## Breadth-First Search
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1254-number-of-closed-islands) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 ## Memoization
@@ -431,6 +436,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0079-word-search) |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1254-number-of-closed-islands) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
 ## Interactive
@@ -462,6 +468,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 ## Union-Find
 |  |
 | ------- |
+| [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1254-number-of-closed-islands) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2076-process-restricted-friend-requests](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2076-process-restricted-friend-requests) |
