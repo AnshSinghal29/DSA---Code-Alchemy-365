@@ -188,6 +188,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0796-rotate-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0796-rotate-string) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1768-merge-strings-alternately) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2409-count-days-spent-together](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2409-count-days-spent-together) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
@@ -211,6 +212,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [1137-n-th-tribonacci-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1137-n-th-tribonacci-number) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -227,6 +229,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0561-array-partition](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0680-valid-palindrome-ii) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3947-maximum-number-of-items-from-sale-ii) |
