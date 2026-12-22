@@ -142,6 +142,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
@@ -196,6 +197,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -234,6 +236,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0680-valid-palindrome-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0680-valid-palindrome-ii) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Simulation
@@ -311,6 +314,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2404-most-frequent-even-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2404-most-frequent-even-element) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3934-smallest-unique-subarray](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3934-smallest-unique-subarray) |
@@ -322,6 +326,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0387-first-unique-character-in-a-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0561-array-partition) |
 | [2404-most-frequent-even-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2404-most-frequent-even-element) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
