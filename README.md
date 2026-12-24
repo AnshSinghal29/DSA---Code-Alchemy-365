@@ -262,6 +262,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0069-sqrtx](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0202-happy-number) |
+| [0319-bulb-switcher](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1137-n-th-tribonacci-number) |
@@ -574,4 +575,8 @@ A curated collection of daily algorithmic challenges and data structure implemen
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0075-sort-colors) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
