@@ -267,6 +267,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0319-bulb-switcher](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0672-bulb-switcher-ii) |
 | [1137-n-th-tribonacci-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1137-n-th-tribonacci-number) |
 | [1201-ugly-number-iii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1352-product-of-the-last-k-numbers) |
@@ -396,6 +397,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0078-subsets](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0287-find-the-duplicate-number) |
+| [0672-bulb-switcher-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0672-bulb-switcher-ii) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Pigeonhole Principle
@@ -405,6 +407,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1254-number-of-closed-islands) |
@@ -454,6 +457,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 |  |
 | ------- |
 | [0079-word-search](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0079-word-search) |
+| [0672-bulb-switcher-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0672-bulb-switcher-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1254-number-of-closed-islands) |
