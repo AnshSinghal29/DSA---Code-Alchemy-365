@@ -34,6 +34,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0179-largest-number) |
+| [0209-minimum-size-subarray-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0209-minimum-size-subarray-sum) |
 | [0229-majority-element-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0239-sliding-window-maximum) |
@@ -153,6 +154,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0069-sqrtx](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0069-sqrtx) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0209-minimum-size-subarray-sum) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0240-search-a-2d-matrix-ii) |
 | [0278-first-bad-version](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0287-find-the-duplicate-number) |
@@ -381,6 +383,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0209-minimum-size-subarray-sum) |
 | [0238-product-of-array-except-self](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0238-product-of-array-except-self) |
 | [1352-product-of-the-last-k-numbers](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -462,6 +465,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 ## Sliding Window
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0239-sliding-window-maximum) |
 | [3364-minimum-positive-sum-subarray](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3364-minimum-positive-sum-subarray) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3411-maximum-subarray-with-equal-products) |
