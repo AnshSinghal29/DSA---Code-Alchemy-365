@@ -81,6 +81,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3842-toggle-light-bulbs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3842-toggle-light-bulbs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3875-construct-uniform-parity-array-i) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3934-smallest-unique-subarray](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3934-smallest-unique-subarray) |
@@ -145,6 +146,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
+| [3842-toggle-light-bulbs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Binary Search
 |  |
@@ -250,6 +252,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3360-stone-removal-game](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3360-stone-removal-game) |
+| [3842-toggle-light-bulbs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3842-toggle-light-bulbs) |
 ## Math
 |  |
 | ------- |
@@ -321,6 +324,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
+| [3842-toggle-light-bulbs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3934-smallest-unique-subarray) |
 ## Counting Sort
 |  |
