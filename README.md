@@ -202,6 +202,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -253,6 +254,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2161-partition-array-according-to-given-pivot](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2161-partition-array-according-to-given-pivot) |
 | [3360-stone-removal-game](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -281,6 +283,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3875-construct-uniform-parity-array-i](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
 | ------- |
