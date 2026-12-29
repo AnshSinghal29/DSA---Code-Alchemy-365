@@ -79,6 +79,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [3411-maximum-subarray-with-equal-products](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3842-toggle-light-bulbs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3842-toggle-light-bulbs) |
@@ -226,6 +227,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3882-minimum-xor-path-in-a-grid) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3946-maximum-number-of-items-from-sale-i) |
 ## Greedy
@@ -405,6 +407,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0090-subsets-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0090-subsets-ii) |
 | [0287-find-the-duplicate-number](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0287-find-the-duplicate-number) |
 | [0672-bulb-switcher-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3568-minimum-moves-to-clean-the-classroom](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3568-minimum-moves-to-clean-the-classroom) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Pigeonhole Principle
@@ -562,6 +565,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [2076-process-restricted-friend-requests](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2076-process-restricted-friend-requests) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Least Common Multiple
 |  |
 | ------- |
@@ -582,6 +586,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 |  |
 | ------- |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
@@ -594,4 +599,8 @@ A curated collection of daily algorithmic challenges and data structure implemen
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0319-bulb-switcher) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
