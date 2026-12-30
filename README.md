@@ -67,6 +67,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [1572-matrix-diagonal-sum](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1572-matrix-diagonal-sum) |
 | [1882-process-tasks-using-servers](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1882-process-tasks-using-servers) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2022-convert-1d-array-into-2d-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2161-partition-array-according-to-given-pivot) |
@@ -195,6 +196,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0796-rotate-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0796-rotate-string) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1768-merge-strings-alternately](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1768-merge-strings-alternately) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -323,6 +325,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0387-first-unique-character-in-a-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0387-first-unique-character-in-a-string) |
 | [1202-smallest-string-with-swaps](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2404-most-frequent-even-element) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -338,6 +341,7 @@ A curated collection of daily algorithmic challenges and data structure implemen
 | [0229-majority-element-ii](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0387-first-unique-character-in-a-string) |
 | [0561-array-partition](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/0561-array-partition) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/2404-most-frequent-even-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/AnshSinghal29/DSA---Code-Alchemy-365/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
